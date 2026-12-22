@@ -9,7 +9,7 @@
 ## 🖼 Предпросмотр
 
 <div align="center">
-  <img src="https://github.com" alt="Интерфейс SanLauncher" width="100%">
+  <img src="https://github.com/goryunov200510-gif/SanLauncher/blob/main/index.html" alt="Интерфейс SanLauncher" width="100%">
 </div>
 
 ---
