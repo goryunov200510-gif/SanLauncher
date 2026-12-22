@@ -42,3 +42,8 @@
 
 * **Sanek2290** — [GitHub профиль](https://github.com/goryunov200510-gif "goryunov200510-gif GitHub")
 * Другие репозитории автора: [SanApp](https://github.com "goryunov200510-gif San") (Minimal Windows 11), [SAN-Z](https://github.com "goryunov200510-gif SAN-Z")
+<div align="center">
+  <img src="icon.ico" alt="SanLauncher Icon" width="96" height="96">
+  <h1>SanLauncher</h1>
+  <p><b>Многофункциональный лаунчер для Minecraft: Java Edition и Bedrock Edition</b></p>
+</div>
