@@ -4,16 +4,6 @@
   <p><b>Многофункциональный лаунчер для Minecraft: Java Edition и Bedrock Edition на базе WebView</b></p>
 </div>
 
----
-
-## 🖼 Предпросмотр
-
-<div align="center">
-  <img src="https://github.com/goryunov200510-gif/SanLauncher/blob/main/index.html" alt="Интерфейс SanLauncher" width="100%">
-</div>
-
----
-
 ## ✨ Основные возможности
 
 * **Поддержка двух изданий игры:**
