@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com" alt="SanLauncher" width="80" height="80">
+  <img src="https://github.com/goryunov200510-gif/SanLauncher/blob/main/icon.ico" alt="SanLauncher" width="80" height="80">
   <h1>SanLauncher</h1>
   <p><b>Многофункциональный лаунчер для Minecraft: Java Edition и Bedrock Edition на базе WebView</b></p>
 </div>
